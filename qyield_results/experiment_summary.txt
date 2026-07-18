@@ -1,0 +1,28 @@
+
+
+QYield Final Experiment Summary
+
+
+Best Hybrid Macro F1:
+0.839
+
+
+Classical baseline:
+0.813
+
+
+Quantum only:
+0.480
+
+
+Trainable quantum feature map:
+0.761
+
+
+Conclusion:
+
+The strongest direction is a shallow photonic
+quantum feature extractor combined with classical
+learning.
+
+

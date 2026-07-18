@@ -1,0 +1,5 @@
+Model,Macro_F1,Description
+Classical baseline,0.813,Classical wafer feature model
+Hybrid best,0.839,Classical + photonic quantum features
+Quantum only,0.48,Quantum feature only
+Trainable quantum map,0.761,Task-trained quantum feature map
